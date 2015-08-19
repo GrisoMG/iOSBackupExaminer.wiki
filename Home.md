@@ -2,33 +2,33 @@ Welcome to the iOSBackupExaminer wiki!
 
 # Requirements
 
-iOSBackupExaminer needs Python version 2.7 and the following packages
-PySide
-Phonenumbers
+iOSBackupExaminer needs Python version 2.7 and the following packages  
+  PySide  
+  Phonenumbers  
 
-# How to use
+# How to use  
+  
+python2.7 main.py  
 
-python2.7 main.py
-
-Will start the main window.
-Here you can open an (password protected) iOS backup.
+Will start the main window.  
+Here you can open an (password protected) iOS backup.  
 
 You can also run a single report with the following commands
 
 ## SMS Extract:
 
-usage: sms_xtract.py [-h] [-s SMSFILE] [-a ABFILE] [-o OUTFILE]
+usage: sms_xtract.py [-h] [-s SMSFILE] [-a ABFILE] [-o OUTFILE]  
 
 Converts an iOS SMS database to HTML.
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -s SMSFILE, --smsdb SMSFILE
-                        input 'SMS Database' (iPhone) file to scan
-  -a ABFILE, --abdb ABFILE
-                        input 'Addressbook Database' (iPhone) file to scan
-  -o OUTFILE, --outfile OUTFILE
-                        optionally choose name of output file
+optional arguments:  
+  -h, --help            show this help message and exit  
+  -s SMSFILE, --smsdb SMSFILE  
+                        input 'SMS Database' (iPhone) file to scan  
+  -a ABFILE, --abdb ABFILE  
+                        input 'Addressbook Database' (iPhone) file to scan  
+  -o OUTFILE, --outfile OUTFILE  
+                        optionally choose name of output file  
 
 ## Threema Extract:
 
